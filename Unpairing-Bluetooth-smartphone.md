@@ -7,3 +7,5 @@ When the phone is an option, AuthenticatorChooser will pre-select the Security k
 To [remove the phone option](https://answers.microsoft.com/en-us/windows/forum/all/how-do-i-remove-an-old-device-from-windows/e4e5fcd5-f281-46b0-b0be-aaa4451a6335?page=1#:~:text=I%20just%20had%20this%20question%20and%20I%27ve%20found%20that%20this%20is%20stored%20in%20the%20registry%2C%20as%20keys%20under%20%0AHKEY_USERS%5CS%2D1%2D5%2D20%5CSoftware%5CMicrosoft%5CCryptography%5CFIDO%5C(Account%20SID)%5CLinkedDevices), you can delete the subkey in `Computer\HKEY_USERS\S-1-5-20\Software\Microsoft\Cryptography\FIDO\<SID>\LinkedDevices` that has its `Name` value set to the phone's name that you want to remove.
 
 You may also back up or rename the key if you want to restore it later. Changes take effect immediately, without signing out or rebooting.
+
+<img src="https://github.com/Aldaviva/AuthenticatorChooser/assets/1417794/7d0b0c58-7e4e-4e41-89cc-539166ccf78d" width="304" alt="Windows Security prompt without paired phone" />
