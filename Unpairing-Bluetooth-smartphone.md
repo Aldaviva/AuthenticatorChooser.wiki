@@ -1,6 +1,6 @@
 If you have already paired a phone with Windows to provide passkeys over Bluetooth, it will appear in the credentials dialog box.
 
-<img src="https://github.com/Aldaviva/AuthenticatorChooser/assets/1417794/cca0d587-ad1e-4eb9-8594-00afca4ca2f5" width="304" alt="Windows Security prompt with paired phone" />
+<img src="https://github.com/Aldaviva/AuthenticatorChooser/assets/1417794/cca0d587-ad1e-4eb9-8594-00afca4ca2f5" width="456" alt="Windows Security prompt with paired phone" />
 
 When a phone is an option, AuthenticatorChooser will pre-select the Security key option, but will not submit it, in case you want to use the phone option.
 
@@ -8,4 +8,4 @@ To [remove the phone option](https://answers.microsoft.com/en-us/windows/forum/a
 
 You may also back up or rename the key if you want to restore it later. Changes take effect immediately, without signing out or rebooting.
 
-<img src="https://github.com/Aldaviva/AuthenticatorChooser/assets/1417794/7d0b0c58-7e4e-4e41-89cc-539166ccf78d" width="304" alt="Windows Security prompt without paired phone" />
+<img src="https://github.com/Aldaviva/AuthenticatorChooser/assets/1417794/7d0b0c58-7e4e-4e41-89cc-539166ccf78d" width="456" alt="Windows Security prompt without paired phone" />
