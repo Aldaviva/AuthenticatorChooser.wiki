@@ -1,1 +1,1 @@
-Did you know that GitHub repository wikis' main pages can't be deleted? How annoying.
+Did you know that GitHub repository wikis' home pages can't be deleted? How annoying.
