@@ -1,1 +1,1 @@
-Welcome to the AuthenticatorChooser wiki!
+Did you know that GitHub repository wikis' main pages can't be deleted? How annoying.
